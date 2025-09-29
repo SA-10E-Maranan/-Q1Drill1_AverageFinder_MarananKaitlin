@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Average Finder</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #abc8e6;
+            padding: 40px;
+            max-width: 400px;
+            margin: auto;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            font-family: "Jersey 10", sans-serif;
+            font-weight: lighter;
+            text-shadow: 1px 2px 1px white;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #3498db;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        p {
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        #average, #result {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Math Quiz Average Finder</h1>
+
+    <p style="font-family: 'Jersey 10', sans-serif; font-weight: lighter; font-size: 22px; color: #2c3e50; text-shadow: 1px 2px 1px white;">Quiz Score 1 (Out of 30):</p>
+    <input style="font-family: Raleway; font-weight: light;" id="score1" type="text">
+
+    <p style="font-family: 'Jersey 10', sans-serif; font-weight: lighter; font-size: 22px; color: #2c3e50; text-shadow: 1px 2px 1px white;">Quiz Score 2 (Out of 30):</p>
+    <input style="font-family: Raleway; font-weight: light;" id="score2" type="text">
+
+    <button py-click="compute_average" style="font-family: 'Jersey 10', sans-serif; font-weight: lighter; font-size: 22px; color: white; text-shadow: 1px 2px 1px #2c3e50;">Compute</button>
+    <br><br>
+    <p style="font-family: Raleway; font-weight: bold; color: #2c3e50;">Average: <span id="average"></span></p>
+    <p style="font-family: Raleway; font-weight: bold; color: #2c3e50;">Passed: <span id="result"></span></p>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
